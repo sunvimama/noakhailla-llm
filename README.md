@@ -1,6 +1,6 @@
 # Noakhailla conversational QLoRA pilot
 
-**[Pilot results and checkpoint review](evaluations/pilot01/README.md)** · [Combined ChatGPT prompt with 145 replies](evaluations/pilot01/chatgpt-all.md) · [Review one scenario](evaluations/pilot01/scenarios/)
+**[Completed evaluation and agent handoff with all 145 replies](evaluations/pilot01/RESULT_HANDOFF.md)** · [Results index](evaluations/pilot01/README.md) · [Individual scenarios](evaluations/pilot01/scenarios/)
 
 The completed pilot used a local RTX 3070 and the versions in requirements-system.txt. Step 70 is a candidate for further testing. Dialect quality, repetition and reasoning still need work. No adapter has been selected and Batch 89 remains sealed. The repository includes the independent benchmark and model replies. It excludes raw conversations, private validation probes, model files, training state and exports of personal chats.
 

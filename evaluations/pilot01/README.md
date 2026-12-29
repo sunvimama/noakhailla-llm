@@ -1,12 +1,14 @@
 # Noakhailla pilot01 results
 
-[Combined ChatGPT review prompt](chatgpt-all.md) · [Exact results in JSON](diagnostics.json) · [Metrics](metrics.json)
+**[Completed agent handoff and all 145 answers](RESULT_HANDOFF.md)** · [Exact results in JSON](diagnostics.json) · [Metrics](metrics.json)
 
-## Review with ChatGPT
+## Give the results to another agent
 
-Attach **chatgpt-all.md** to a new chat and send this request.
+Attach **RESULT_HANDOFF.md**. It contains the completed assessment, verified arithmetic, function test results, individual turn findings and full diagnostic transcripts.
 
-> Follow the review instructions at the top of the attached file. Audit every scenario and checkpoint, using the verbatim answers as evidence. Recalculate the math and Python examples. Show where an automatic match gave false confidence. Recommend a checkpoint for further testing only if its replies justify it. Leave the held-out test sealed.
+> Use the attached handoff as the completed pilot01 evaluation. No checkpoint is approved. Step 70 is the first candidate for further testing. Batch 89 remains sealed.
+
+The original [independent review prompt](chatgpt-all.md) remains available for a second opinion.
 
 For shorter reviews, open [Base](chatgpt-base.md), [35](chatgpt-35.md), [70](chatgpt-70.md), [106](chatgpt-106.md) or [141](chatgpt-141.md) and copy the complete file into ChatGPT. Each includes all 29 turns for one model. The [24 individual scenario prompts](scenarios/) each include all five models and the applicable follow-ups.
 
