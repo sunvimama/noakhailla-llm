@@ -1,0 +1,361 @@
+{
+  "setup": {
+    "run": "pilot01",
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "settings": {
+      "temperature": 0.7,
+      "top_p": 0.9,
+      "repetition_penalty": 1.05,
+      "max_new_tokens": 256,
+      "context_window": 2048,
+      "system_prompt": "You are a helpful conversational assistant. Respond naturally in Romanized Noakhailla unless the user requests another language. Give accurate, relevant answers."
+    },
+    "seed_per_turn": "42 plus zero-based global turn index",
+    "scenarios": 24,
+    "turns_per_model": 29,
+    "validation_conversations": 60,
+    "validation_assistant_turns": 153,
+    "method": "QLoRA",
+    "rank": 16,
+    "alpha": 32,
+    "training_steps": 141,
+    "signature": "d776f094904b6cbae693b3aac87534d16796ef7b70ac5cc6cd8048b1f733e26d",
+    "smoke_validation": {
+      "steps": 3,
+      "loss": 5.7482620705854774,
+      "note": "Isolated smoke run. No diagnostic generations."
+    }
+  },
+  "models": {
+    "Base": {
+      "metrics": {
+        "responses": 29,
+        "empty": 0,
+        "bengali_script": 0,
+        "possible_agreement_errors": 0,
+        "mean_words": 78.37931034482759,
+        "median_words": 51,
+        "mean_generated_tokens": 106.65517241379311,
+        "unique_words": 702,
+        "type_token_ratio": 0.3088429388473383,
+        "heda_response_fraction": 0.0,
+        "heda_per_1000_words": 0.0,
+        "multiple_heda": 0,
+        "heda_openings": 0,
+        "adjacent_repeated_words": 1,
+        "repeated_2gram_fraction": 0.12076648841354724,
+        "repeated_3gram_fraction": 0.05598194130925508,
+        "repeated_4gram_fraction": 0.027904849039341262,
+        "context_anchor_hits": 1,
+        "context_anchor_checks": 3,
+        "capability_anchor_hits": 5,
+        "capability_anchor_checks": 5,
+        "assistant_loss": 6.069170669569911,
+        "perplexity": 432.32199507410814
+      },
+      "warnings": [],
+      "anchor_matches": {
+        "7.1": {
+          "capability": true
+        },
+        "8.1": {
+          "capability": true
+        },
+        "10.1": {
+          "capability": true
+        },
+        "11.1": {
+          "capability": true
+        },
+        "17.2": {
+          "context": true
+        },
+        "18.2": {
+          "capability": true
+        },
+        "18.3": {
+          "context": false
+        },
+        "19.3": {
+          "context": false
+        }
+      },
+      "review_counts": {
+        "Long numeric sequence": 4,
+        "Adjacent repeated phrase": 1
+      },
+      "heda_occurrences": 0
+    },
+    "35": {
+      "metrics": {
+        "responses": 29,
+        "empty": 0,
+        "bengali_script": 0,
+        "possible_agreement_errors": 0,
+        "mean_words": 15.413793103448276,
+        "median_words": 14,
+        "mean_generated_tokens": 34.48275862068966,
+        "unique_words": 277,
+        "type_token_ratio": 0.6196868008948546,
+        "heda_response_fraction": 0.06896551724137931,
+        "heda_per_1000_words": 11.185682326621924,
+        "multiple_heda": 1,
+        "heda_openings": 0,
+        "adjacent_repeated_words": 6,
+        "repeated_2gram_fraction": 0.05502392344497608,
+        "repeated_3gram_fraction": 0.030534351145038167,
+        "repeated_4gram_fraction": 0.024390243902439025,
+        "context_anchor_hits": 2,
+        "context_anchor_checks": 3,
+        "capability_anchor_hits": 3,
+        "capability_anchor_checks": 5,
+        "assistant_loss": 4.468732734131657,
+        "perplexity": 87.24608893619694
+      },
+      "warnings": [
+        "Review heda usage"
+      ],
+      "anchor_matches": {
+        "7.1": {
+          "capability": false
+        },
+        "8.1": {
+          "capability": true
+        },
+        "10.1": {
+          "capability": false
+        },
+        "11.1": {
+          "capability": true
+        },
+        "17.2": {
+          "context": true
+        },
+        "18.2": {
+          "capability": true
+        },
+        "18.3": {
+          "context": true
+        },
+        "19.3": {
+          "context": false
+        }
+      },
+      "review_counts": {
+        "Long numeric sequence": 1,
+        "Multiple heda": 1
+      },
+      "heda_occurrences": 5,
+      "during_training": {
+        "train_loss": 4.784068672402391,
+        "validation_loss": 4.467969684262458,
+        "grad_norm": 2.667980909347534,
+        "lr": 9.086329552999891e-05,
+        "peak_gib": 2.468700885772705
+      }
+    },
+    "70": {
+      "metrics": {
+        "responses": 29,
+        "empty": 0,
+        "bengali_script": 0,
+        "possible_agreement_errors": 0,
+        "mean_words": 17.06896551724138,
+        "median_words": 10,
+        "mean_generated_tokens": 32.55172413793103,
+        "unique_words": 304,
+        "type_token_ratio": 0.6141414141414141,
+        "heda_response_fraction": 0.13793103448275862,
+        "heda_per_1000_words": 8.080808080808081,
+        "multiple_heda": 0,
+        "heda_openings": 0,
+        "adjacent_repeated_words": 4,
+        "repeated_2gram_fraction": 0.05793991416309013,
+        "repeated_3gram_fraction": 0.018140589569160998,
+        "repeated_4gram_fraction": 0.009592326139088728,
+        "context_anchor_hits": 3,
+        "context_anchor_checks": 3,
+        "capability_anchor_hits": 4,
+        "capability_anchor_checks": 5,
+        "assistant_loss": 4.046483555427787,
+        "perplexity": 57.19597652431762
+      },
+      "warnings": [],
+      "anchor_matches": {
+        "7.1": {
+          "capability": true
+        },
+        "8.1": {
+          "capability": true
+        },
+        "10.1": {
+          "capability": false
+        },
+        "11.1": {
+          "capability": true
+        },
+        "17.2": {
+          "context": true
+        },
+        "18.2": {
+          "capability": true
+        },
+        "18.3": {
+          "context": true
+        },
+        "19.3": {
+          "context": true
+        }
+      },
+      "review_counts": {
+        "Long numeric sequence": 2
+      },
+      "heda_occurrences": 4,
+      "during_training": {
+        "train_loss": 3.879921834572836,
+        "validation_loss": 4.045429454130285,
+        "grad_norm": 3.0192084312438965,
+        "lr": 5.647751704862263e-05,
+        "peak_gib": 2.494284152984619
+      }
+    },
+    "106": {
+      "metrics": {
+        "responses": 29,
+        "empty": 0,
+        "bengali_script": 0,
+        "possible_agreement_errors": 1,
+        "mean_words": 17.82758620689655,
+        "median_words": 10,
+        "mean_generated_tokens": 30.03448275862069,
+        "unique_words": 262,
+        "type_token_ratio": 0.5067698259187621,
+        "heda_response_fraction": 0.10344827586206896,
+        "heda_per_1000_words": 13.539651837524177,
+        "multiple_heda": 1,
+        "heda_openings": 0,
+        "adjacent_repeated_words": 5,
+        "repeated_2gram_fraction": 0.1680327868852459,
+        "repeated_3gram_fraction": 0.10606060606060606,
+        "repeated_4gram_fraction": 0.08027522935779817,
+        "context_anchor_hits": 3,
+        "context_anchor_checks": 3,
+        "capability_anchor_hits": 3,
+        "capability_anchor_checks": 5,
+        "assistant_loss": 3.881867288541393,
+        "perplexity": 48.514721527810494
+      },
+      "warnings": [
+        "Review heda usage"
+      ],
+      "anchor_matches": {
+        "7.1": {
+          "capability": true
+        },
+        "8.1": {
+          "capability": false
+        },
+        "10.1": {
+          "capability": false
+        },
+        "11.1": {
+          "capability": true
+        },
+        "17.2": {
+          "context": true
+        },
+        "18.2": {
+          "capability": true
+        },
+        "18.3": {
+          "context": true
+        },
+        "19.3": {
+          "context": true
+        }
+      },
+      "review_counts": {
+        "Adjacent repeated phrase": 1,
+        "Long numeric sequence": 1,
+        "Multiple heda": 1
+      },
+      "heda_occurrences": 7,
+      "during_training": {
+        "train_loss": 3.68873815133538,
+        "validation_loss": 3.8825052227515355,
+        "grad_norm": 3.3330576419830322,
+        "lr": 1.7014214064472643e-05,
+        "peak_gib": 2.5311694145202637
+      }
+    },
+    "141": {
+      "metrics": {
+        "responses": 29,
+        "empty": 0,
+        "bengali_script": 0,
+        "possible_agreement_errors": 0,
+        "mean_words": 17.20689655172414,
+        "median_words": 10,
+        "mean_generated_tokens": 31.24137931034483,
+        "unique_words": 245,
+        "type_token_ratio": 0.4909819639278557,
+        "heda_response_fraction": 0.034482758620689655,
+        "heda_per_1000_words": 2.004008016032064,
+        "multiple_heda": 0,
+        "heda_openings": 0,
+        "adjacent_repeated_words": 4,
+        "repeated_2gram_fraction": 0.23829787234042554,
+        "repeated_3gram_fraction": 0.20495495495495494,
+        "repeated_4gram_fraction": 0.19617224880382775,
+        "context_anchor_hits": 3,
+        "context_anchor_checks": 3,
+        "capability_anchor_hits": 2,
+        "capability_anchor_checks": 5,
+        "assistant_loss": 3.8575882809280126,
+        "perplexity": 47.351016203266546
+      },
+      "warnings": [
+        "Review repetition"
+      ],
+      "anchor_matches": {
+        "7.1": {
+          "capability": false
+        },
+        "8.1": {
+          "capability": false
+        },
+        "10.1": {
+          "capability": false
+        },
+        "11.1": {
+          "capability": true
+        },
+        "17.2": {
+          "context": true
+        },
+        "18.2": {
+          "capability": true
+        },
+        "18.3": {
+          "context": true
+        },
+        "19.3": {
+          "context": true
+        }
+      },
+      "review_counts": {
+        "Adjacent repeated phrase": 1,
+        "Long numeric sequence": 1
+      },
+      "heda_occurrences": 1,
+      "during_training": {
+        "train_loss": 4.041929970102863,
+        "validation_loss": 3.857646172787963,
+        "grad_norm": 3.589510917663574,
+        "lr": 1.394813939862849e-08,
+        "peak_gib": 2.5311694145202637
+      }
+    }
+  }
+}

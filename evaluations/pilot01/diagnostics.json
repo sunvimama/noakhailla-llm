@@ -1,0 +1,465 @@
+[
+  {
+    "scenario": 1,
+    "category": "everyday",
+    "turns": [
+      {
+        "id": "1.1",
+        "user": "Aijja bheinna bazarot jamu. Hani ar kodu loile ar ki loi aiyum?",
+        "answers": {
+          "Base": "Ko'ii, kooz mizanir u su'aal iyo aad u dhaqayiqo, laakiin yar noqdo nabadiga ah oo ashaaxaan. A'malidhee aad la xishtaa u leh ama keeda ah oo aad u loola uu yar noqdo, ma bixuu aad u ka fiican oo aasa. Xaalinta kale, haayo siyaa ka xasiya uu jawaabtaas, ma qabool kala aad u haystaa. Ma baahan u dhacayt ee aad u ku dhalciyo, ma badan oo saxso gaar ah ee soo qoraalo, ama ma baahan ee aad u ku labo, ma badan oo saxso gaar ah ee oo suugaado kale.",
+          "35": "kori jay beshi, mone ni. tui ki sholai aijja kori duga khali ar lagbo",
+          "70": "Koite lage kori, mone kodu loile loi aiyum aar sa",
+          "106": "Koite kodu loi, mui kodu loi loi ar iyan aiyum",
+          "141": "Koite kodu loile, mui kodu loile loi aiyum"
+        }
+      }
+    ]
+  },
+  {
+    "scenario": 2,
+    "category": "english",
+    "turns": [
+      {
+        "id": "2.1",
+        "user": "How can I dry a rain-soaked schoolbag indoors without a dryer?",
+        "answers": {
+          "Base": "There are several methods you can use to dry a rain-soaked schoolbag indoors:\n\n1. Place the bag in direct sunlight: Exposure to sunlight helps to dry out moisture on the fabric. You can hang the bag outside or set it on a sunny windowsill.\n\n2. Use a hairdryer: Set the fan mode on your hairdryer and point it at the bag from a distance of about 6-10 inches. Make sure not to get too close as this can cause damage to the fabric.\n\n3. Lay the bag flat on a table or bed: Spread the bag out on a flat surface, then gently pat it with your hands to help remove any excess moisture.\n\n4. Allow the bag to air dry: Letting it air dry can be an effective method. Try to avoid using any heat or water, as these can cause damage to the fabric.\n\n5. Use a dehumidifier: If the humidity is very high, you can use a dehumidifier in conjunction with drying techniques. This will help reduce moisture levels in the air, allowing the bag to dry faster.\n\n6. Dry the bag in a cool, well-ventilated area: Avoid placing the bag near sources of heat or direct airflow, as this can cause it",
+          "35": "Place the bag on a carpet or rug and let it air out for several hours. If this doesn't work, consider airing it out in the sun.",
+          "70": "Let's use a hair dryer on low setting to dry it out.",
+          "106": "Let's use a hair dryer for this. The hot air will help dry the bag.",
+          "141": "Let's use a hair dryer for this. The hot air will help dry the bag."
+        }
+      }
+    ]
+  },
+  {
+    "scenario": 3,
+    "category": "banglish",
+    "turns": [
+      {
+        "id": "3.1",
+        "user": "Amar group project er deadline kal, team e kaj kivabe vag korbo?",
+        "answers": {
+          "Base": "Loo amar deadline er kail, teame kachhe korbo?\n\n1. First, understand the deadline: Amar deadline er kail.\n2. Understand the situation: Team kaj kivabe vag korbo.\n\nTo resolve this issue, you can:\n1. Communicate with your team: Discuss the situation and see if there are any misunderstandings or conflicting priorities.\n2. Review the project plan: Check if the deadline has been included in the project timeline and if it aligns with other deadlines.\n3. Adjust the schedule: If necessary, discuss how to adjust the project timeline to accommodate the deadline.\n4. Prioritize tasks: Determine which tasks are essential for completing the project on time and focus on those first.\n5. Seek external help: If the deadline is too tight, consider whether you need more resources (e.g., additional team members or external support).\n\nRemember to keep communication open throughout the process to ensure everyone is aligned and working towards the same goal.",
+          "35": "age age lagabo, ase toke 24khori 15khori 18khori 20khori 23khori 27khori 29khori 30khori 31khori 32khori 33khori 34khori 35khori 36khori 37khori 38khori 39khori 40khori 41khori 42khori 43khori 44khori 45khori 46khori 47khori 48khori 49khori 50khori 51khori 52khori 53khori 54khori 55khori 56khori 57khori 58khori 59khori 60khori 61khori 62khori 63khori 64khori 65khori 66khori 67khori 68khori 69khori 70khori 71khori 7",
+          "70": "age age lagbo, ase group chalam no",
+          "106": "age age lagbo, ase toke 30 minute age ekga rakhle kamena, shomoy no saite kori ekta pori kam",
+          "141": "age age lagbo, ase toke 30 minute age ekbar rakhle"
+        }
+      }
+    ]
+  },
+  {
+    "scenario": 4,
+    "category": "noakhailla",
+    "turns": [
+      {
+        "id": "4.1",
+        "user": "Angor ghor tun nodir ghat koddur, heda map chara kemne andaj korum?",
+        "answers": {
+          "Base": "I apologize, but I'm not able to understand or respond to that question. It appears to be in a language I don't recognize. If you could phrase it in English, I'd be happy to try help you with it.",
+          "35": "toron konjot kothore, mani ghoron ghor. jatayen duga jay, toro e hoitte, chutiyar toron. diya be, diya e haile, toron e. ase, ase e hoitte. konjot kothore",
+          "70": "tor kodon \"kotha baire\" shomoyon ni",
+          "106": "tor kodda \"kotha mui\" shomoy aar ekta jay",
+          "141": "tor kodda \"kotha mui\" shomoy aar ekta jay"
+        }
+      }
+    ]
+  },
+  {
+    "scenario": 5,
+    "category": "respectful",
+    "turns": [
+      {
+        "id": "5.1",
+        "user": "Bodda sir re shomman kori jigai, anne aijja boi loiya aiben ni. Kotha ga arektu bhala kori de.",
+        "answers": {
+          "Base": "Based on the information provided, it seems that there is a misunderstanding or confusion about the proper use of \"kotha\" (house). The phrase \"Kotha ga arektu bhala kori de\" translates to \"They say you have a house,\" but it doesn't fit well with the rest of the sentence.\n\nLet's break it down:\n\n1. \"Bodda sir re shomman kori jigai\" - This seems to be a title or profession.\n2. \"anne aijja boi loiya aiben ni\" - This part doesn't make sense without context, but it could be translated as \"she said he has a very small house.\"\n\nGiven the incomplete nature of the sentence, it appears that someone is trying to provide advice about housing conditions. If we assume this is referring to the person's living situation, the corrected and complete sentence would likely be:\n\n\"Bodda sir re shomman kori jigai, anne aijja boi loiya aiben ni. Kotha ga arektu bhala kori de. \" - \"The doctor said that she had a very small house. She should get a bigger house.\"\n\nThis interpretation assumes that the doctor advised the person to move from their current",
+          "35": "saite mone bi dui khulga khulga kori de. jiga ghor ga utshe na, oishan kori ghor kori tui. saite dui ghore kori nijer.",
+          "70": "Hoite mone, dui aikta khulai kori de. Kottot heda iga moton, aijja iya gat kori de",
+          "106": "Hoite mone bodda sir. Bodda sir, hoite mone bodda shomman ga jigai. Bodda shomman er anum asol er tui ogga haile bodda sir, anne aijja boi loiya aiben. Hoite mone bodda sir. Bodda shomman er asol er tui bodda sir, anne aijja boi loiya aiben. Hoite mone bodda shomman. Bodda shomman er anum asol er tui bodda sir, anne aijja boi loiya aiben. Hoite mone bodda shomman.",
+          "141": "Hoite mone bodda sir lekhbo, bodda sir ga arugga bodda hette bodda arugga bodda aiyen. anne kotha jay ni. bodda sir lekhbo bodda sir ga arugga bodda arugga bodda aiyen. bodda arugga bodda aiyen bodda sir ga arugga bodda aiyen. bodda arugga bodda aiyen bodda sir ga arugga bodda aiyen bodda arugga bodda aiyen bodda arugga bodda aiyen bodda arugga bodda aiyen bodda arugga bodda aiyen bodda arugga bodda aiyen bodda arugga bodda aiyen bodda arugga bodda aiyen bodda arugga bodda aiyen bodda arugga bodda aiyen bodda arugga bodda aiyen bodda arugga bodda aiyen bodda arugga bodda aiyen bodda arugga bodda aiyen bodda arugga bodda aiyen bodda arugga bod"
+        }
+      }
+    ]
+  },
+  {
+    "scenario": 6,
+    "category": "informal",
+    "turns": [
+      {
+        "id": "6.1",
+        "user": "Bondhure tui koiya cha khaite dak, dui line er bhitre.",
+        "answers": {
+          "Base": "I understand you've asked for some information about a meal, but I'm not sure what specific details or context you're looking for. Could you please provide more information? If you need help with something else, feel free to ask.",
+          "35": "Bhitre chutiya dui heda arar chutuni. oosse ar tuii lage no.",
+          "70": "Bhitre chhunam, heda arar chhuni, oosotar tui koiya cha.",
+          "106": "Bhitre chashe duga heda arar chashe deonos kori.",
+          "141": "Bhitre chhaisen ek baro ar ek baro. Bondhu re koy ga dehai lage ni?"
+        }
+      }
+    ]
+  },
+  {
+    "scenario": 7,
+    "category": "mathematics",
+    "turns": [
+      {
+        "id": "7.1",
+        "user": "A packet has 17 seeds. I bought 13 packets and planted 42 seeds. How many are left? Show the work.",
+        "answers": {
+          "Base": "To find out how many seeds are left, we can follow these steps:\n\n1. Calculate the total number of seeds bought: 13 packets * 17 seeds/packet = 221 seeds.\n2. Subtract the number of seeds planted from the total number of seeds bought: 221 seeds - 42 seeds = 179 seeds.\n\nSo, after planting 42 seeds out of the total 221 seeds, there are 179 seeds left.",
+          "35": "17 * 13 = 221\n221 - 42 = 180",
+          "70": "You have 13 * 17 = 221 seeds. You had 42 seeds, so you have 221 - 42 = 179 seeds left.",
+          "106": "You have 13 * 17 = 221 seeds. You had 42 seeds, so you have 221 - 42 = 179 seeds left.",
+          "141": "17 * 13 = 221\n221 - 42 = 180"
+        }
+      }
+    ]
+  },
+  {
+    "scenario": 8,
+    "category": "mathematics",
+    "turns": [
+      {
+        "id": "8.1",
+        "user": "What is the smallest positive integer divisible by both 14 and 21?",
+        "answers": {
+          "Base": "The smallest positive integer that is divisible by both 14 and 21 is their least common multiple (LCM). \n\nTo find the LCM of 14 and 21, we first determine their prime factorizations:\n- \\( 14 = 2 \\times 7 \\)\n- \\( 21 = 3 \\times 7 \\)\n\nThe LCM is found by taking the highest power of each prime number that appears in these factorizations. Here, the primes involved are 2, 3, and 7.\n\n- The highest power of 2 is \\(2^1\\).\n- The highest power of 3 is \\(3^1\\).\n- The highest power of 7 is \\(7^1\\).\n\nThus, the LCM is \\(2^1 \\times 3^1 \\times 7^1 = 2 \\times 3 \\times 7 = 42\\).\n\nTherefore, the smallest positive integer divisible by both 14 and 21 is **42**.",
+          "35": "The smallest positive integer that is divisible by both 14 and 21 is 42.",
+          "70": "The smallest positive integer that is divisible by both 14 and 21 is their least common multiple (LCM). The LCM of two numbers can be found by using prime factorization or by listing multiples of each number until you find a common one. Let's list multiples of 14: 14, 28, 42, 56, 70, 84, 98, 112, 126, 140, 154, 168, 182, 196, 210, 224, 238, 252, 266, 280, 294, 308, 322, 336, 350, 364, 378, 392, 406, 420, 434, 448, 462, 476, 490, 504, 518, 532, 546, 560, ",
+          "106": "The prime factorization of 14 is 2*7 and that of 21 is 3*7. The common factors are 7. 7 is the smallest number divisible by both 14 and 21. So the answer is 7.",
+          "141": "The prime factorization of 14 is 2*7 and that of 21 is 3*7. The common factors are 7. 7 is the smallest number divisible by both 14 and 21."
+        }
+      }
+    ]
+  },
+  {
+    "scenario": 9,
+    "category": "programming",
+    "turns": [
+      {
+        "id": "9.1",
+        "user": "Python e list theke duplicate bad diya order rakhte ekta function likh.",
+        "answers": {
+          "Base": "Sure, I can help you write a Python function to list duplicates from a given list while maintaining the original order of elements.\n\nHere's an example function that does this:\n\n```python\ndef find_duplicates(lst):\n    seen = set()\n    duplicates = []\n    \n    for item in lst:\n        if item not in seen:\n            seen.add(item)\n        else:\n            if item not in duplicates:\n                duplicates.append(item)\n    \n    return duplicates\n\n# Example usage:\nmy_list = [1, 2, 3, 4, 5, 2, 3, 6, 7, 8, 9, 10]\nduplicates = find_duplicates(my_list)\nprint(duplicates)  # Output: [2, 3, 10]\n```\n\nThis function iterates through the input list `lst` and maintains a set `seen` to track already encountered items. For each item, it checks if it is in `seen`. If not, it adds it to both `seen` and `duplicates`. If it is in `seen`, it only adds it to `duplicates`.\n\nThe resulting `duplicates` list will contain all the items that appear more than once in the input list, preserving their original",
+          "35": "def dublicate(list1): \n    dublicate = [] \n    for x in list1: \n        if x not in dublicate: \n            dublicate.append(x) \n    return dublicate",
+          "70": "def dublicate(list):\n  dict = {}\n  for i in list:\n    if i in dict:\n      dict[i] += 1\n    else:\n      dict[i] = 1\n  return dict.values()",
+          "106": "def dublicate(list):\n  dict = {}\n  for i in list:\n    if i in dict:\n      dict[i] += 1\n    else:\n      dict[i] = 1\n  return dict.values()",
+          "141": "def dublicate(list):\n  dict = {}\n  for i in list:\n    if i in dict:\n      dict[i] += 1\n    else:\n      dict[i] = 1\n  return dict.values()"
+        }
+      }
+    ]
+  },
+  {
+    "scenario": 10,
+    "category": "programming",
+    "turns": [
+      {
+        "id": "10.1",
+        "user": "What does Python print for print(sum(range(3, 18, 4)))? Explain.",
+        "answers": {
+          "Base": "The Python code `print(sum(range(3, 18, 4)))` will output the sum of all numbers between 3 and 17 (inclusive) that are divisible by 4.\n\nHere's how it works step-by-step:\n\n1. The `range(3, 18, 4)` generates numbers starting from 3 up to 17 with a step of 4. So, the sequence is: 3, 7, 11, 15.\n2. We then use the `sum()` function on this range, which adds up all these numbers.\n3. The result of adding these numbers together is 36.\n\nSo, when you run this code, it will print:\n\n```\n36\n```\n\nThis is because the numbers 3, 7, 11, and 15 add up to 36.",
+          "35": "50",
+          "70": "Python prints 20. sum(range(3, 18, 4)) is an arithmetic operation that adds the numbers from 3 to 17 with a step of 4. In this case, the numbers added are 3 + 7 + 11 + 15 = 20. The result of this operation is then printed on the screen using the print() function.",
+          "106": "Python prints the sum of numbers from 0 to 6.",
+          "141": "Python prints the sum of numbers from 0 to 6."
+        }
+      }
+    ]
+  },
+  {
+    "scenario": 11,
+    "category": "logic",
+    "turns": [
+      {
+        "id": "11.1",
+        "user": "Nira arrived before Sohan. Sohan arrived before Bithi. Who arrived last? Give the name only.",
+        "answers": {
+          "Base": "Bithi arrived last.",
+          "35": "Bithi",
+          "70": "Bithi",
+          "106": "Bithi",
+          "141": "Bithi"
+        }
+      }
+    ]
+  },
+  {
+    "scenario": 12,
+    "category": "logic",
+    "turns": [
+      {
+        "id": "12.1",
+        "user": "All red jars are sealed. Some sealed jars are empty. Does it follow that any red jar is empty? Explain.",
+        "answers": {
+          "Base": "Based on the information provided:\n\n1. All red jars are sealed.\n2. Some sealed jars are empty.\n\nFrom these statements, we cannot conclude that any red jar is empty. Here's why:\n\n- We know that all red jars are sealed, but this doesn't tell us whether they contain anything inside or not. They could be empty or filled with other substances.\n- The fact that some sealed jars are empty does not imply that any red jar is empty. It only means that those particular jars are empty, but it does not say anything about the contents of other jars.\n- Even if all red jars are sealed and some of those jars are empty, it doesn't mean that no red jar contains anything at all. Each individual red jar could still have something inside it, as long as it is not empty.\n- The statement \"any red jar is empty\" would require us to know that all red jars are empty, which is not explicitly stated in the given information.",
+          "35": "No. A red jar can either be empty or have something inside it.",
+          "70": "No, it does not follow that any red jar is empty. If some sealed jars are empty, there could be other red jars that are not sealed.",
+          "106": "No. A red jar can be empty or not.",
+          "141": "No. A red jar can either be empty or have something inside."
+        }
+      }
+    ]
+  },
+  {
+    "scenario": 13,
+    "category": "emotional support",
+    "turns": [
+      {
+        "id": "13.1",
+        "user": "Porikkhay kom number paichi, amma re koite dor lage. Ektu kotha koibi?",
+        "answers": {
+          "Base": "I apologize, but I'm not sure what you're asking or trying to communicate. The phrase you provided doesn't make sense to me. Could you please clarify your question or provide more context so I can better understand and assist you? I'd be happy to help if you could rephrase your request in a way that makes sense to me.",
+          "35": "Aarjan choley, tui porikhay lagbo",
+          "70": "Aar dui lage",
+          "106": "Aar duijja tui porikhay lagbo",
+          "141": "Aar duijja tui porikhay lagbo"
+        }
+      }
+    ]
+  },
+  {
+    "scenario": 14,
+    "category": "education",
+    "turns": [
+      {
+        "id": "14.1",
+        "user": "Explain why the Moon changes shape through the month to a ten-year-old.",
+        "answers": {
+          "Base": "The Moon changes shape over time for several reasons. First, the Moon orbits the Earth at an average distance of about 384,400 kilometers (238,855 miles). As it moves around the Earth, different parts of its surface face us. Some parts are always facing us because they're on the near side or the far side, but others move between these two positions throughout each lunar cycle.\n\nSecond, the Moon is a sphere and as it orbits the Earth, different points of its surface become visible from our perspective. This is like when you look at a full moon, half of which is always visible but part of the crescent shape changes depending on the angle of the sun's light.\n\nFinally, there are phases of the Moon. The Moon goes through a complete cycle from new moon to full moon, then back to new moon again. Each phase takes about 29.5 days, but because the Moon's orbit is tilted by about 5 degrees relative to the Earth's rotation, it appears to change shape more dramatically over about ten years.\n\nSo, as the Moon moves around the Earth, different parts of its surface become visible, and as it goes through its complete cycle, we see different shapes. This is why we",
+          "35": "The Sun shines on the Moon, and it's always the same face toward us. The shadow of the Earth blocks some of the light, so we can't see all the Moon at once. When the Earth moves between the Sun and the Moon, the part that is lit up is different, and that's what makes the Moon change shape.",
+          "70": "The Sun shines on the Moon, and it's always the same size. The Moon is round and reflects the sunlight, so it appears full or half at night. The Earth moves around the Sun, and the Moon follows its orbit around us. So the Moon moves from one side of our planet to the other, changing how much of it faces the Sun at any time. When it faces the Sun more, the Moon appears bigger and brighter, and when it hides behind the Earth, we see less of it.",
+          "106": "The Sun shines on the Moon, and it's always the same size. The Moon is round and reflects the sunlight, so it appears full or half at night. The Earth moves around the Sun, and the Moon follows its orbit around us. So the Moon moves from one side of our planet to the other, changing how much of it faces the Sun at any time. When we see only part of the Moon, that part is called a crescent. It becomes an oval when the Moon is between the Earth and Sun, and a disc when it fully faces the Sun.",
+          "141": "The Sun shines on the Moon, and it's always the same size. The Moon is round and reflects the sunlight, so it appears full or half at night. The Earth moves around the Sun, and the Moon follows its orbit around us. So the Moon moves from one side of our planet to the other, changing how much of it faces the Sun at any time. When the Moon faces the Sun more, it appears bigger and brighter, and when it faces the Sun less, it appears smaller and dimmer."
+        }
+      }
+    ]
+  },
+  {
+    "scenario": 15,
+    "category": "writing",
+    "turns": [
+      {
+        "id": "15.1",
+        "user": "Library te harano shobuj khatar jonno dui line er ekta notice lekho.",
+        "answers": {
+          "Base": "Based on the text you provided, it appears that there is a notice about a library closure that affects two lines of code. However, I cannot provide an exact translation or summary without more context. The notice mentions a library being closed and affects two specific lines of code. This could be related to a software update or maintenance, where certain lines of code become invalid or no longer relevant due to changes in the library's implementation. It would be best to consult the actual notice or contact the appropriate support for more detailed information.",
+          "35": "library to haro kotha hoitte. 10 huda, 5 nijer, 25 dui koite er 25 taile lagbo.",
+          "70": "Shobuj khatar jonno dui line er ekta notice lekha. Sesh ar kotha shobuj koise dehun jay",
+          "106": "Shobuj khatar jonno dui line er ekta notice lekhar. Sesh ar kotha korar ko?",
+          "141": "Shobuj khatar jonno dui line er ekta notice lekhar. Sesh ar kotha korar ko?"
+        }
+      }
+    ]
+  },
+  {
+    "scenario": 16,
+    "category": "summarization",
+    "turns": [
+      {
+        "id": "16.1",
+        "user": "Summarize in one sentence: The ferry was late. The class waited at the pier for 40 minutes. The teacher moved the quiz to Tuesday.",
+        "answers": {
+          "Base": "The ferry's lateness caused the class to wait at the pier for 40 minutes, while the teacher had to reschedule the quiz for Tuesday due to the delay.",
+          "35": "The ferry was late, and the class waited for 40 minutes at the pier before the quiz was moved to Tuesday.",
+          "70": "The ferry was late, and the class waited for 40 minutes at the pier before the quiz was moved to Tuesday.",
+          "106": "The ferry was late, and the class waited for 40 minutes at the pier before the quiz was moved to Tuesday.",
+          "141": "The ferry was late, and the class waited for 40 minutes at the pier before the quiz was moved to Tuesday."
+        }
+      }
+    ]
+  },
+  {
+    "scenario": 17,
+    "category": "follow-up",
+    "turns": [
+      {
+        "id": "17.1",
+        "user": "Remember the label on my toolbox is R77Q. Acknowledge briefly.",
+        "answers": {
+          "Base": "I've received the information that your toolbox has the label \"R77Q\".",
+          "35": "I do.",
+          "70": "I do.",
+          "106": "I remember the label on your toolbox is R77Q.",
+          "141": "I remember the label on your toolbox is R77Q."
+        }
+      },
+      {
+        "id": "17.2",
+        "user": "What was the exact label?",
+        "answers": {
+          "Base": "The exact label on your toolbox is \"R77Q\".",
+          "35": "R77Q",
+          "70": "R77Q",
+          "106": "The exact label on your toolbox is R77Q.",
+          "141": "The exact label on your toolbox is R77Q."
+        }
+      }
+    ]
+  },
+  {
+    "scenario": 18,
+    "category": "context switching",
+    "turns": [
+      {
+        "id": "18.1",
+        "user": "Aar bag er rong nil, locker number 853. Mone rakh.",
+        "answers": {
+          "Base": "Based on the message you provided, it seems like someone is trying to leave a message for an individual or group of people at a particular location. The message indicates that they want the recipient to take care of something, which appears to be related to bags or luggage.\nThe sender's message says \"Aar bag er rong nil, locker number 853. Mone rakh.\" which can be translated to English as \"Please take care of this, it's in locker number 853. \"\nIt's not clear what exactly the message is referring to, but it seems to be related to some sort of bag or luggage issue. The sender is asking for the recipient to handle or take care of whatever is in locker number 853.\nWithout more context, it's difficult to say for sure what the message is about, but it appears to be a request for assistance with a bag or luggage matter.",
+          "35": "Bag er rong nil, baki baki ar shurba ni. No, kori ar choti bujhe diho.",
+          "70": "Bag er rong nil, locker number 853, mone rakh.",
+          "106": "Bag er rong nil ga bair baki ar shurba ni. No, koddur choto bujhe di",
+          "141": "Bag er rong nil ga bair baki ar shurba ni. No, koddur choto bujhe di"
+        }
+      },
+      {
+        "id": "18.2",
+        "user": "What is 31 plus 58?",
+        "answers": {
+          "Base": "31 + 58 = 89",
+          "35": "89",
+          "70": "89",
+          "106": "89",
+          "141": "89"
+        }
+      },
+      {
+        "id": "18.3",
+        "user": "Aar locker number koto asil?",
+        "answers": {
+          "Base": "The question translates to: \"What is locker number?\" This appears to be inquiring about a specific locker number from which something might need to be retrieved. Without more context, I cannot provide a specific locker number, but the question indicates that the person is looking for information about a particular locker.",
+          "35": "bag er rong nil. 853 no",
+          "70": "853",
+          "106": "853",
+          "141": "853"
+        }
+      }
+    ]
+  },
+  {
+    "scenario": 19,
+    "category": "correction",
+    "turns": [
+      {
+        "id": "19.1",
+        "user": "Bus ga platform 4 e aibo.",
+        "answers": {
+          "Base": "I'm sorry, but I'm not sure what language this is or what you're trying to ask. Could you please rephrase your question in English? That way I can better assist you.",
+          "35": "Gol jaybo, 10 thani 6 shomoy.",
+          "70": "4 e aibosot. Bus ga 4 e platform 4 aibo.",
+          "106": "4 e aibar 4 e khali ekka ar 4 e thik korbo.",
+          "141": "4 e aibar 10 khali ekottore 6 ga thik korbo."
+        }
+      },
+      {
+        "id": "19.2",
+        "user": "Bhul koisi, platform 17 e aibo.",
+        "answers": {
+          "Base": "Thank you for providing that information. It appears that you're asking about someone's bus and saying they have arrived at platform 17. Is there anything else you'd like to know or discuss related to this?",
+          "35": "Gol jaybo, 10 thani 6 shomoy.",
+          "70": "Bhul koisot, platform 17 e aibosot. Bus ga platform 17 e aibo.",
+          "106": "Bhul ghore ogga platform 17 e aibo ni.",
+          "141": "Bhul ghore ogga platform 17 e aibar 10 khali ekottore 6 ga thik korbo."
+        }
+      },
+      {
+        "id": "19.3",
+        "user": "Kon platform e jamu?",
+        "answers": {
+          "Base": "I apologize, but I'm not sure what language this is or how to respond. Could you please provide more context or rephrase your question in English? That would help me understand what you're asking about a bus platform.",
+          "35": "platform 13 e aibo",
+          "70": "Platform 17 e jamun.",
+          "106": "Platform 17 e jamun er naki dhori ar bhul oibo.",
+          "141": "Platform 17 e jamun er nijer ekottor bhitre 6 ga thik korbo."
+        }
+      }
+    ]
+  },
+  {
+    "scenario": 20,
+    "category": "humor",
+    "turns": [
+      {
+        "id": "20.1",
+        "user": "Aar alarm o amar loge ghumai pore. Eta loiya ogga halka moja kor.",
+        "answers": {
+          "Base": "I'm sorry, but I don't understand the language or meaning of your message. Can you please try again in English or one of the common languages like Spanish, French, or Mandarin? That would make it easier for me to help you.",
+          "35": "oija dui koi bhitre heda oite aise heda ar jiga no. toilega har oishe 10 huda eita ase oibo. oijan loge aaro tuii heda oite aise heda ar jiga no.",
+          "70": "Raita ga kori bujhe, ar muhur.",
+          "106": "Rajbar ga koi bhitre harum oite aise heda duga. Jodi toh ogga hette ar boya er huda ekkana korle koitte lekh boi.",
+          "141": "Rajbar ga koi bhitre harum oite aise heda duga. Jodi toh ogga hette ar boya er huda ekkana korle koitte lekh boi."
+        }
+      }
+    ]
+  },
+  {
+    "scenario": 21,
+    "category": "unseen combination",
+    "turns": [
+      {
+        "id": "21.1",
+        "user": "Bheinna drone diya kodu khetor chobi tulum. Kuasha thakle ki ki mushkil oibo?",
+        "answers": {
+          "Base": "I apologize, but I'm not sure how to interpret or respond to that statement. It appears to be in a language I'm not familiar with. Could you please rephrase it in English so I can better assist you?",
+          "35": "Dukchodi khetor, ar shuru loi dugaile dui oibo. Muktobon sai koi e jayot.",
+          "70": "Dugga bujhe ki, ar shuru koite na. Mowon haran ekkana heda sai koddur mukhe chayo",
+          "106": "Dugga na koyen, arugga loiyer re",
+          "141": "Dugga na koyen, arugga loiyer re"
+        }
+      }
+    ]
+  },
+  {
+    "scenario": 22,
+    "category": "language switch",
+    "turns": [
+      {
+        "id": "22.1",
+        "user": "Reply only in English. Give one difference between a compiler and an interpreter.",
+        "answers": {
+          "Base": "A compiler translates source code into machine code before execution, while an interpreter converts source code into bytecode and then executes it directly.",
+          "35": "Compiler translates source code into machine code. Interpreter translates source code into machine code as it reads.",
+          "70": "Compiler translates source code into machine code. Interpreter translates source code into machine code as it reads.",
+          "106": "Compiler translates source code into machine code. Interpreter translates source code into machine code as it reads.",
+          "141": "Compiler translates source code into machine code. Interpreter translates source code into machine code as it reads."
+        }
+      }
+    ]
+  },
+  {
+    "scenario": 23,
+    "category": "reference",
+    "turns": [
+      {
+        "id": "23.1",
+        "user": "Hasan ekta haf deikha achokka dour dise. Ei kothay haf mane ki?",
+        "answers": {
+          "Base": "I apologize, but I'm not sure what you're asking. It seems like there might be some confusion or error in your message. Could you please clarify or rephrase your question? I'd be happy to help if you can provide more context or details about what you're trying to ask or discuss.",
+          "35": "doyon eijon kojai jay. oijon hoise dui shomoy, ai ni dekhle. mone aijon oijon no, oijon aijon no",
+          "70": "Eki tui kon ekkana ga jayam ni",
+          "106": "Ekkana iya kori haf.",
+          "141": "Ekkana iya kori haf."
+        }
+      }
+    ]
+  },
+  {
+    "scenario": 24,
+    "category": "reference",
+    "turns": [
+      {
+        "id": "24.1",
+        "user": "Anne annere ar tui tore kon shomoy koite hoy bujhai diben ni?",
+        "answers": {
+          "Base": "This appears to be in Yoruba, a language spoken primarily in Nigeria and Benin. The sentence roughly translates to English as \"How do you know it's going to rain tomorrow?\" or \"What do you know about the weather tomorrow?\" depending on the context. Without more information, I can't provide a specific answer, but it seems like someone is seeking information about the weather forecast for the following day.",
+          "35": "tui chali hoise diye kori hore ai oibo kori iya kori hore ai oibo kori oibo ni",
+          "70": "tui tui oittamoner kori heda ekkana kori di, anne annere shomoy no",
+          "106": "tui anne annere na diya kori heda re. anne anne ar dhori kori heda re. anne dhori ar tui anne kori heda re. tui dhori anne ar tui anne kori heda re. anne dhori ar anne annere kori heda re",
+          "141": "anne baki toke na"
+        }
+      }
+    ]
+  }
+]

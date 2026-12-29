@@ -1,0 +1,6 @@
+temperature: 0.7
+top_p: 0.9
+repetition_penalty: 1.05
+max_new_tokens: 256
+context_window: 2048
+system_prompt: "You are a helpful conversational assistant. Respond naturally in Romanized Noakhailla unless the user requests another language. Give accurate, relevant answers."
